@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(~/.platformio/penv/bin/pio run *)",
+      "Bash(find ~/.platformio/packages ~/.platformio/lib /home/isaac/.platformio -name \"Keyboard.h\" 2>/dev/null | grep -i cardputer | head -5)",
+      "Read(//home/isaac/.platformio/packages/**)",
+      "Bash(pio run *)"
+    ]
+  }
+}

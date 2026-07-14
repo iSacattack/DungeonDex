@@ -1,0 +1,67 @@
+{
+  "name": "Lyra Moonwhisper",
+  "class": "Wizard",
+  "race": "Elf (High)",
+  "background": "Sage",
+  "subclass": "Evocation",
+  "feat": "Magic Initiate (Wizard)",
+  "tools": "Calligrapher's Supplies",
+  "languages": "Common, Elvish, Draconic",
+  "level": 5,
+  "class2": "",
+  "level2": 0,
+  "stats": { "str": 8, "dex": 14, "con": 12, "int": 18, "wis": 13, "cha": 10 },
+  "saves_prof": { "str": false, "dex": false, "con": false, "int": true, "wis": true, "cha": false },
+  "skills_prof": {
+    "acrobatics": false, "animal_handling": false, "arcana": true, "athletics": false,
+    "deception": false, "history": true, "insight": false, "intimidation": false,
+    "investigation": true, "medicine": false, "nature": false, "perception": true,
+    "performance": false, "persuasion": false, "religion": false,
+    "sleight_of_hand": false, "stealth": false, "survival": false
+  },
+  "combat": {
+    "ac": 13, "initiative_bonus": 0, "speed": 30,
+    "hp_max": 27, "hp_current": 27, "hp_temp": 0,
+    "hit_dice_total": 5, "hit_dice_remaining": 5
+  },
+  "death_saves": { "successes": 0, "failures": 0 },
+  "attacks": [
+    { "name": "Fire Bolt",    "bonus": "+7", "damage": "2d10 fire" },
+    { "name": "Quarterstaff", "bonus": "+2", "damage": "1d6-1 B" },
+    { "name": "",             "bonus": "",   "damage": "" }
+  ],
+  "spell_slots": {
+    "1": { "max": 4, "used": 1 }, "2": { "max": 3, "used": 1 }, "3": { "max": 2, "used": 1 },
+    "4": { "max": 0, "used": 0 }, "5": { "max": 0, "used": 0 }, "6": { "max": 0, "used": 0 },
+    "7": { "max": 0, "used": 0 }, "8": { "max": 0, "used": 0 }, "9": { "max": 0, "used": 0 }
+  },
+  "currency": { "pp": 0, "gp": 75, "sp": 10, "cp": 0 },
+  "inventory": [
+    "Spellbook", "Component Pouch", "Arcane Focus (Crystal)",
+    "Scholar's Pack", "Dagger", "Ink & Quill",
+    "Spell Scroll: Counterspell", "Pearl (100gp, Identify)"
+  ],
+  "inventory_qty": [ 1, 1, 1, 1, 2, 1, 1, 1 ],
+  "spells": [
+    { "name": "Fire Bolt",        "level": 0, "prepared": true  },
+    { "name": "Mage Hand",        "level": 0, "prepared": true  },
+    { "name": "Light",            "level": 0, "prepared": false },
+    { "name": "Prestidigitation", "level": 0, "prepared": false },
+    { "name": "Magic Missile",    "level": 1, "prepared": true  },
+    { "name": "Shield",           "level": 1, "prepared": true  },
+    { "name": "Detect Magic",     "level": 1, "prepared": false },
+    { "name": "Sleep",            "level": 1, "prepared": false },
+    { "name": "Misty Step",       "level": 2, "prepared": true  },
+    { "name": "Scorching Ray",    "level": 2, "prepared": true  },
+    { "name": "Web",              "level": 2, "prepared": false },
+    { "name": "Fireball",         "level": 3, "prepared": true  },
+    { "name": "Counterspell",     "level": 3, "prepared": true  },
+    { "name": "Fly",              "level": 3, "prepared": false }
+  ],
+  "notes": "Sculpt Spells: allies auto-save vs my evocations.\nThe Ironforge sigil predates the clan - ask Thorin.",
+  "status": {
+    "inspiration": false,
+    "exhaustion": 0,
+    "conditions": []
+  }
+}

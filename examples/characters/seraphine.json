@@ -1,0 +1,60 @@
+{
+  "name": "Seraphine Duskbane",
+  "class": "Paladin",
+  "race": "Tiefling",
+  "background": "Guard",
+  "subclass": "Vengeance",
+  "feat": "Alert",
+  "tools": "Gaming Set (cards)",
+  "languages": "Common, Infernal",
+  "level": 3,
+  "class2": "Warlock",
+  "level2": 2,
+  "stats": { "str": 16, "dex": 10, "con": 14, "int": 8, "wis": 10, "cha": 16 },
+  "saves_prof": { "str": false, "dex": false, "con": false, "int": false, "wis": true, "cha": true },
+  "skills_prof": {
+    "acrobatics": false, "animal_handling": false, "arcana": false, "athletics": true,
+    "deception": true, "history": false, "insight": true, "intimidation": true,
+    "investigation": false, "medicine": false, "nature": false, "perception": false,
+    "performance": false, "persuasion": false, "religion": false,
+    "sleight_of_hand": false, "stealth": false, "survival": false
+  },
+  "combat": {
+    "ac": 18, "initiative_bonus": 0, "speed": 30,
+    "hp_max": 44, "hp_current": 9, "hp_temp": 0,
+    "hit_dice_total": 5, "hit_dice_remaining": 4
+  },
+  "death_saves": { "successes": 0, "failures": 0 },
+  "attacks": [
+    { "name": "Longsword",     "bonus": "+6", "damage": "1d8+3 S" },
+    { "name": "Eldritch Blast","bonus": "+6", "damage": "1d10 force" },
+    { "name": "Javelin",       "bonus": "+6", "damage": "1d6+3 P" }
+  ],
+  "spell_slots": {
+    "1": { "max": 5, "used": 2 }, "2": { "max": 0, "used": 0 }, "3": { "max": 0, "used": 0 },
+    "4": { "max": 0, "used": 0 }, "5": { "max": 0, "used": 0 }, "6": { "max": 0, "used": 0 },
+    "7": { "max": 0, "used": 0 }, "8": { "max": 0, "used": 0 }, "9": { "max": 0, "used": 0 }
+  },
+  "currency": { "pp": 0, "gp": 62, "sp": 40, "cp": 15 },
+  "inventory": [
+    "Chain Mail", "Shield", "Longsword", "Javelin",
+    "Holy Symbol (amulet)", "Manacles", "Hooded Cloak",
+    "Contract (sealed, DO NOT READ)"
+  ],
+  "inventory_qty": [ 1, 1, 1, 3, 1, 1, 1, 1 ],
+  "spells": [
+    { "name": "Eldritch Blast",    "level": 0, "prepared": true  },
+    { "name": "Minor Illusion",    "level": 0, "prepared": false },
+    { "name": "Hex",               "level": 1, "prepared": true  },
+    { "name": "Bless",             "level": 1, "prepared": true  },
+    { "name": "Searing Smite",     "level": 1, "prepared": false },
+    { "name": "Armor of Agathys",  "level": 1, "prepared": false },
+    { "name": "Cure Wounds",       "level": 1, "prepared": true  }
+  ],
+  "notes": "Lv1 slots = 3 paladin + 2 pact (pact pair back on SHORT rest - track by hand).\nVow: the Baron dies last.",
+  "status": {
+    "inspiration": false,
+    "exhaustion": 0,
+    "conditions": ["poisoned", "frightened"]
+  }
+}
